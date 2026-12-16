@@ -1,6 +1,6 @@
 # مساعد المستندات العربي (Arabic RAG)
 
-![tests](https://github.com/YOUR-USERNAME/arabic-rag-assistant/actions/workflows/tests.yml/badge.svg)
+![tests](https://github.com/Ali-upp/arabic-rag-assistant/actions/workflows/tests.yml/badge.svg)
 
 تطبيق يجاوب عن أسئلتك من ملفات PDF العربية التي ترفعها، ويذكر مصدر كل معلومة (اسم الملف ورقم الصفحة).
 
@@ -32,7 +32,7 @@ PDF ──► loader.py ──► مقاطع نصية ──► embeddings.py �
 يحتاج Python 3.10 أو أحدث.
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/arabic-rag-assistant.git
+git clone https://github.com/Ali-upp/arabic-rag-assistant.git
 cd arabic-rag-assistant
 
 python3 -m venv .venv
