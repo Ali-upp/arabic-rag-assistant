@@ -1,0 +1,18 @@
+# أسرار: لا ترفع هذا الملف أبداً
+.env
+
+# بيئة بايثون وملفات مؤقتة
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# ملفات أنظمة التشغيل والمحررات
+.DS_Store
+.idea/
+.vscode/
+
+# مخرجات تجارب محلية
+results.txt
+chunk0.txt
+*.zip

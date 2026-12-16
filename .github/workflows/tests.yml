@@ -1,0 +1,15 @@
+name: tests
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      # الاختبارات لا تحتاج sentence-transformers (نستخدم نموذج وهمي)، فالتثبيت أخف
+      - run: pip install pypdf numpy faiss-cpu anthropic python-dotenv streamlit pytest httpx
+      - run: python -m pytest -q
